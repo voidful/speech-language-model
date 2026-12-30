@@ -7,6 +7,7 @@
 
 This repository is a collection of papers and learning resources related to speech language models. Please feel free to suggest more!
 
+For a short reading path, start with [learning resources](#learning-resources), then browse [2021](#2021), [2022](#2022) and [2023](#2023). For each paper, note the input representation, whether prediction is over text or speech units, and how generated speech is evaluated. Keep transcription metrics separate from listening results.
 
 ## Learning resources
 
